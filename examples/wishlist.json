@@ -1,0 +1,26 @@
+{
+  "budget": 180,
+  "currency": "USD",
+  "people": [
+    {"name": "Mom", "likes": ["gardening", "tea"], "note": "She kept every plant alive this year.",
+     "options": [
+       {"gift": "Heirloom seed collection", "price": 34, "delight": 8},
+       {"gift": "Cast-iron teapot", "price": 58, "delight": 9},
+       {"gift": "Garden kneeler + gloves", "price": 42, "delight": 7}]},
+    {"name": "Dad", "likes": ["fishing", "history"], "note": "Still tells the big-catch story.",
+     "options": [
+       {"gift": "Vintage lure set", "price": 27, "delight": 7},
+       {"gift": "Illustrated atlas of old maps", "price": 49, "delight": 9},
+       {"gift": "Insulated fishing flask", "price": 22, "delight": 5}]},
+    {"name": "Sister", "likes": ["photography", "hiking"], "note": "New camera, same mountains.",
+     "options": [
+       {"gift": "Leather camera strap", "price": 45, "delight": 9},
+       {"gift": "Trail snack subscription", "price": 30, "delight": 6},
+       {"gift": "Instant film 3-pack", "price": 38, "delight": 8}]},
+    {"name": "Best friend", "likes": ["board games", "coffee"], "note": "Undefeated at Catan. For now.",
+     "options": [
+       {"gift": "Co-op board game", "price": 52, "delight": 10},
+       {"gift": "Single-origin coffee duo", "price": 36, "delight": 7},
+       {"gift": "Dice tower, walnut", "price": 41, "delight": 8}]}
+  ]
+}
